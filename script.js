@@ -25,12 +25,3 @@ window.addEventListener("hashchange", activateTabFromHash);
 activateTabFromHash();
 
 document.getElementById("year").textContent = new Date().getFullYear();
-
-const form = document.getElementById("contact-form");
-const status = document.getElementById("form-status");
-
-form.addEventListener("submit", (e) => {
-  e.preventDefault();
-  status.textContent = "Thanks! This form isn't connected to a server yet, so wire it up to an email service or backend to actually receive messages.";
-  form.reset();
-});
